@@ -9,7 +9,7 @@ Built with free Hugging Face models and a beautiful Streamlit UI inspired by top
 
 ---
 
-## ✨ Features
+## Features
 - **Modern, attractive UI** with gradient backgrounds and animated robot art
 - **Upload PDFs/DOCX** or paste YouTube/website URLs
 - **Deep analysis & summarization** of all sources
@@ -23,7 +23,7 @@ Built with free Hugging Face models and a beautiful Streamlit UI inspired by top
 
 ---
 
-## ⚠️ Required: Download Models Manually
+## Required: Download Models Manually
 
 > **The required models are NOT included in this repository. You must download them yourself before running the app.**
 
@@ -48,7 +48,7 @@ snapshot_download(repo_id="google/flan-t5-base", repo_type="model", local_dir=".
 
 ---
 
-## 🚀 Quickstart
+## Quickstart
 
 ### 1. **Clone the repository**
 ```bash
@@ -73,7 +73,7 @@ streamlit run app.py
 
 ---
 
-## 🖥️ Usage
+## Usage
 1. **Landing Page:**
    - See a beautiful hero section with a robot and "Start Chatting" button.
 2. **Start Chatting:**
@@ -90,7 +90,7 @@ streamlit run app.py
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Streamlit** (UI)
 - **LangChain** (RAG pipeline)
 - **Hugging Face Transformers** (Flan-T5, MiniLM)
@@ -100,7 +100,7 @@ streamlit run app.py
 
 ---
 
-## ❓ Troubleshooting
+## Troubleshooting
 - **Models not found error:**
   - Make sure you have downloaded the required models and placed them in the correct folders as described above.
 - **No answer found:**
@@ -112,18 +112,18 @@ streamlit run app.py
 
 ---
 
-## 📄 License
+## License
 MIT
 
 ---
 
-## 🙏 Credits
+## Credits
 - Robot vector art: [Your image source or credit]
 - UI inspiration: Modern AI landing pages
 
 ---
 
-## 💡 Tips
+## Tips
 - For best results, use clear, well-structured documents and URLs.
 - The app works offline if models are pre-downloaded.
 - You can customize the UI and prompts in `app.py`.
