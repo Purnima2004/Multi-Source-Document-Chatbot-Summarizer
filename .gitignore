@@ -1,0 +1,9 @@
+venv/
+.env
+*.env
+ENV/
+.env.* 
+myenv/
+.streamlit/
+.vscode/
+.git/

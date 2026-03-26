@@ -1,0 +1,17 @@
+streamlit
+python-dotenv
+langchain>=0.1.0
+langchain-community
+langchain-core
+langchain-classic
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers>=2.2.2
+faiss-cpu
+torch
+transformers>=4.36.0,<5.0.0
+youtube-transcript-api
+trafilatura
+requests
+pypdf
+docx2txt
